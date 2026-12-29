@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/prabhujee1608/Leetcode/tree/master/0066-plus-one) |
+| [0070-climbing-stairs](https://github.com/prabhujee1608/Leetcode/tree/master/0070-climbing-stairs) |
 | [1201-ugly-number-iii](https://github.com/prabhujee1608/Leetcode/tree/master/1201-ugly-number-iii) |
 ## Stack
 |  |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/prabhujee1608/Leetcode/tree/master/0022-generate-parentheses) |
+| [0070-climbing-stairs](https://github.com/prabhujee1608/Leetcode/tree/master/0070-climbing-stairs) |
 | [2262-total-appeal-of-a-string](https://github.com/prabhujee1608/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 ## Backtracking
 |  |
@@ -182,4 +184,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/prabhujee1608/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/prabhujee1608/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
