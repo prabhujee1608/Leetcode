@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/prabhujee1608/Leetcode/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/prabhujee1608/Leetcode/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/prabhujee1608/Leetcode/tree/master/1201-ugly-number-iii) |
 ## Math
 |  |
@@ -195,4 +196,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/prabhujee1608/Leetcode/tree/master/0005-longest-palindromic-substring) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/prabhujee1608/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
